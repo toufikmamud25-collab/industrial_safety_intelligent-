@@ -1,0 +1,31 @@
+rules:
+  - id: GAS-HOTWORK-CRITICAL
+    enabled: true
+    minimum_severity: CRITICAL
+    temporal_window_seconds: 120
+    conditions:
+      methane_greater_than: 0.5
+      methane_trend: increasing
+      hot_work_permit_active: true
+      workers_present: true
+      ventilation_health_less_than: 50
+    risk_bonus: 42
+    actions:
+      - suspend_hot_work_permit
+      - evacuate_workers
+      - notify_emergency_team
+      - preserve_evidence
+  - id: CONFINED-SPACE-OXYGEN-DEFICIENCY
+    enabled: true
+    minimum_severity: CRITICAL
+    conditions:
+      oxygen_less_than: 19.5
+      confined_space_permit_active: true
+      workers_present: true
+  - id: BOILER-OVERPRESSURE
+    enabled: true
+    minimum_severity: CRITICAL
+    conditions:
+      pressure_above_limit: true
+      relief_valve_health_less_than: 50
+      maintenance_overdue: true

@@ -1,0 +1,10 @@
+DEMONSTRATION PROCEDURE — NOT A REGULATORY STANDARD
+
+Escalating pressure with rising temperature, a degraded relief valve,
+or overdue maintenance requires:
+
+- Load reduction
+- Verification using independent instruments
+- Notification of the control room
+- Controlled isolation after approval
+- Preparation for evacuation of the nearby area

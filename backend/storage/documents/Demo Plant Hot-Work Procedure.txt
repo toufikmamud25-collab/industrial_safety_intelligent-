@@ -1,0 +1,18 @@
+DEMONSTRATION PROCEDURE — NOT A REGULATORY STANDARD
+
+Section 1: Preconditions
+
+A hot-work permit requires valid gas testing, effective ventilation,
+an assigned fire watch, and removal or isolation of combustible material.
+
+Section 2: Suspension
+
+Suspend hot work when methane or combustible gas is increasing,
+ventilation falls below its required condition, smoke is detected,
+or workers cannot be accounted for.
+
+Section 3: Emergency Actions
+
+Stop ignition sources, warn the control room, evacuate the affected zone,
+isolate equipment under approved authority, preserve sensor and CCTV evidence,
+and account for all workers.
